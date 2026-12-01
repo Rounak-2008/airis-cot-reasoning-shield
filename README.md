@@ -7,7 +7,7 @@
 [![Hardware: Hackathon GPU Cluster](https://img.shields.io/badge/Hardware-Cluster%20GPU%20(OpenAI--Compatible)-success?style=for-the-badge)](#hardware--execution-environment)
 
 > **AIRIS Research Hackathon (Nov 22–24, 2026)**  
-> **Authors**: Team Rounak (`rounak.c26293@nst.rishihood.edu.in`)  
+> **Authors**: Team Zero Day (`rounak.c26293@nst.rishihood.edu.in`)  
 > **Evaluated Architectures**: `Qwen3-30B-A3B` (Sparse MoE) vs. `Qwen3-32B` (Dense Transformer)  
 > **Replicated Foundations**:
 > * **Paper #2**: *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting* (Turpin et al., NeurIPS 2023)
